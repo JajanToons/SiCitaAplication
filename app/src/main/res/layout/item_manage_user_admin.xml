@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="12dp">
+
+    <TextView
+        android:id="@+id/tvUserId"
+        style="@style/TableBodyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:gravity="center"
+        tools:text="10" />
+
+    <TextView
+        android:id="@+id/tvUsername"
+        style="@style/TableBodyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:maxLines="2"
+        tools:text="Hanip (Anda)" />
+
+    <TextView
+        android:id="@+id/tvUserEmail"
+        style="@style/TableBodyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="5"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:maxLines="2"
+        tools:text="jajansehat03@gmail.com" />
+
+</LinearLayout>

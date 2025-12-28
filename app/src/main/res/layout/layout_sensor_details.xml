@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:columnCount="2"
+    android:rowCount="3"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <TextView style="@style/SensorLabel" app:drawableStartCompat="@drawable/ic_water_level" android:text="Ketinggian Air" />
+    <TextView android:id="@+id/tvWaterLevelValue" style="@style/SensorValue" tools:text="451.0 cm" />
+
+    <TextView style="@style/SensorLabel" app:drawableStartCompat="@drawable/ic_temperature" android:text="Suhu" />
+    <TextView android:id="@+id/tvTemperatureValue" style="@style/SensorValue" tools:text="26.3 °C" />
+
+    <TextView style="@style/SensorLabel" app:drawableStartCompat="@drawable/ic_rainfall" android:text="Hujan" />
+    <TextView android:id="@+id/tvRainfallValue" style="@style/SensorValue" tools:text="--" />
+
+    <TextView style="@style/SensorLabel" app:drawableStartCompat="@drawable/ic_turbidity" android:text="Kekeruhan" />
+    <TextView android:id="@+id/tvTurbidityValue" style="@style/SensorValue" tools:text="2821.1 NTU" />
+
+    <TextView style="@style/SensorLabel" app:drawableStartCompat="@drawable/ic_tds" android:text="TDS" />
+    <TextView android:id="@+id/tvTdsValue" style="@style/SensorValue" tools:text="79.9 ppm" />
+
+    <TextView android:id="@+id/tvAlertCount" style="@style/SensorLabel.Alert" android:layout_columnSpan="2" app:drawableStartCompat="@drawable/ic_alert" tools:text="Peringatan Banjir: 12 kali"/>
+
+    <TextView android:id="@+id/tvTimestamp" android:layout_columnSpan="2" style="@style/TimestampText" tools:text="Update: 2025-08-24 14:27"/>
+
+</GridLayout>

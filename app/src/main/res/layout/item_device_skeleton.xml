@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardBackgroundColor="?attr/cardColor"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <View
+            android:id="@+id/ivDeviceIcon_skeleton"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="?attr/dividerColor"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/tvDeviceName_skeleton"
+            android:layout_width="0dp"
+            android:layout_height="20sp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:background="?attr/dividerColor"
+            app:layout_constraintEnd_toStartOf="@+id/tvStatus_skeleton"
+            app:layout_constraintStart_toEndOf="@+id/ivDeviceIcon_skeleton"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/tvDeviceLocation_skeleton"
+            android:layout_width="0dp"
+            android:layout_height="14sp"
+            android:layout_marginTop="4dp"
+            android:background="?attr/dividerColor"
+            app:layout_constraintStart_toStartOf="@+id/tvDeviceName_skeleton"
+            app:layout_constraintTop_toBottomOf="@+id/tvDeviceName_skeleton"
+            app:layout_constraintEnd_toEndOf="@id/tvDeviceName_skeleton" />
+
+        <View
+            android:id="@+id/tvStatus_skeleton"
+            android:layout_width="70dp"
+            android:layout_height="24dp"
+            android:background="?attr/dividerColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/sensor_list_skeleton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvDeviceLocation_skeleton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="12dp">
+                <View
+                    android:id="@+id/ic_water_skeleton"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="?attr/dividerColor"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_toEndOf="@id/ic_water_skeleton"
+                    android:layout_width="120dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_marginStart="16dp"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_width="80dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"/>
+            </RelativeLayout>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="?attr/dividerColor"
+                android:layout_marginStart="36dp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="12dp">
+                <View
+                    android:id="@+id/ic_temp_skeleton"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="?attr/dividerColor"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_toEndOf="@id/ic_temp_skeleton"
+                    android:layout_width="80dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_marginStart="16dp"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_width="70dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"/>
+            </RelativeLayout>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="?attr/dividerColor"
+                android:layout_marginStart="36dp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="12dp">
+                <View
+                    android:id="@+id/ic_rain_skeleton"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="?attr/dividerColor"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_toEndOf="@id/ic_rain_skeleton"
+                    android:layout_width="90dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_marginStart="16dp"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_width="100dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"/>
+            </RelativeLayout>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="?attr/dividerColor"
+                android:layout_marginStart="36dp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="12dp">
+                <View
+                    android:id="@+id/ic_turbidity_skeleton"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="?attr/dividerColor"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_toEndOf="@id/ic_turbidity_skeleton"
+                    android:layout_width="110dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_marginStart="16dp"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_width="80dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"/>
+            </RelativeLayout>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="?attr/dividerColor"
+                android:layout_marginStart="36dp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="12dp">
+                <View
+                    android:id="@+id/ic_tds_skeleton"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="?attr/dividerColor"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_toEndOf="@id/ic_tds_skeleton"
+                    android:layout_width="50dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_marginStart="16dp"
+                    android:layout_centerVertical="true"/>
+                <View
+                    android:layout_width="90dp"
+                    android:layout_height="16sp"
+                    android:background="?attr/dividerColor"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"/>
+            </RelativeLayout>
+
+        </LinearLayout>
+
+
+        <View
+            android:id="@+id/warning_skeleton"
+            android:layout_width="180dp"
+            android:layout_height="16dp"
+            android:layout_marginTop="20dp"
+            android:background="?attr/dividerColor"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/sensor_list_skeleton"/>
+
+        <View
+            android:id="@+id/update_skeleton"
+            android:layout_width="120dp"
+            android:layout_height="11sp"
+            android:background="?attr/dividerColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/warning_skeleton"
+            app:layout_constraintBottom_toBottomOf="@id/warning_skeleton"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/warning_skeleton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/dividerColor"
+                android:layout_marginEnd="8dp"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/dividerColor"/>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

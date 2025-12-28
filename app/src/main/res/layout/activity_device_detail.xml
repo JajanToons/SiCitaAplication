@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/detail_root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/backgroundColor"
+    tools:context=".ui.DeviceDetailActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/cardColor"
+        app:elevation="4dp">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar_detail"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshLayout_detail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:id="@+id/nestedScrollViewDetail"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="16dp"
+                    android:paddingBottom="16dp">
+
+                    <androidx.cardview.widget.CardView
+                        style="@style/SettingsCardView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp">
+
+                        <RelativeLayout
+                            style="@style/SettingsCardContent"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvTitleLatestData"
+                                style="@style/SettingsCardTitle"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:text="Data Terkini"
+                                android:textColor="?attr/textColorPrimary" />
+
+                            <GridLayout
+                                android:id="@+id/gridLayout"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:columnCount="2"
+                                android:rowCount="3"
+                                android:layout_below="@id/tvTitleLatestData">
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:orientation="vertical"
+                                    android:padding="8dp">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Ketinggian Air"
+                                        android:textColor="?attr/textColorSecondary"
+                                        android:textSize="12sp" />
+
+                                    <TextView
+                                        android:id="@+id/tvCurrentWaterLevel"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="?attr/textColorPrimary"
+                                        android:textSize="16sp"
+                                        android:textStyle="bold"
+                                        tools:text="-- cm" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:orientation="vertical"
+                                    android:padding="8dp">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Suhu"
+                                        android:textColor="?attr/textColorSecondary"
+                                        android:textSize="12sp" />
+
+                                    <TextView
+                                        android:id="@+id/tvCurrentTemperature"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="?attr/textColorPrimary"
+                                        android:textSize="16sp"
+                                        android:textStyle="bold"
+                                        tools:text="-- °C" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:orientation="vertical"
+                                    android:padding="8dp">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Status Hujan"
+                                        android:textColor="?attr/textColorSecondary"
+                                        android:textSize="12sp" />
+
+                                    <TextView
+                                        android:id="@+id/tvCurrentRainfall"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="?attr/textColorPrimary"
+                                        android:textSize="16sp"
+                                        android:textStyle="bold"
+                                        tools:text="---" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:orientation="vertical"
+                                    android:padding="8dp">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="TDS"
+                                        android:textColor="?attr/textColorSecondary"
+                                        android:textSize="12sp" />
+
+                                    <TextView
+                                        android:id="@+id/tvCurrentTds"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="?attr/textColorPrimary"
+                                        android:textSize="16sp"
+                                        android:textStyle="bold"
+                                        tools:text="-- ppm" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_columnWeight="1"
+                                    android:orientation="vertical"
+                                    android:padding="8dp">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Kekeruhan"
+                                        android:textColor="?attr/textColorSecondary"
+                                        android:textSize="12sp" />
+
+                                    <TextView
+                                        android:id="@+id/tvCurrentTurbidity"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="?attr/textColorPrimary"
+                                        android:textSize="16sp"
+                                        android:textStyle="bold"
+                                        tools:text="-- NTU" />
+                                </LinearLayout>
+                            </GridLayout>
+
+                            <TextView
+                                android:id="@+id/tvSummaryLastUpdate"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:textColor="?attr/textColorSecondary"
+                                android:textSize="12sp"
+                                tools:text="Update: 12 Agu 2025, 18:21"
+                                android:layout_below="@id/gridLayout"
+                                android:layout_alignParentEnd="true"/>
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginBottom="8dp"
+                        app:cardBackgroundColor="?attr/filterButtonBackgroundColorUnchecked"
+                        app:cardElevation="0dp"
+                        app:shapeAppearance="@style/ShapeAppearance.App.Pill"
+                        app:strokeColor="?attr/buttonBorderColor"
+                        app:strokeWidth="1dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnPreset7d"
+                                style="@style/Widget.App.Button.Filter.InsideCard"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="7 Hari"
+                                android:textAllCaps="false"
+                                android:textSize="12sp" />
+
+                            <View
+                                android:layout_width="1dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginVertical="8dp"
+                                android:background="?attr/buttonBorderColor" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnPreset30d"
+                                style="@style/Widget.App.Button.Filter.InsideCard"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="30 Hari"
+                                android:textAllCaps="false"
+                                android:textSize="12sp" />
+
+                            <View
+                                android:layout_width="1dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginVertical="8dp"
+                                android:background="?attr/buttonBorderColor" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnPreset90d"
+                                style="@style/Widget.App.Button.Filter.InsideCard"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="90 Hari"
+                                android:textAllCaps="false"
+                                android:textSize="12sp" />
+
+                            <View
+                                android:layout_width="1dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginVertical="8dp"
+                                android:background="?attr/buttonBorderColor" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnPresetAll"
+                                style="@style/Widget.App.Button.Filter.InsideCard"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Semua"
+                                android:textAllCaps="false"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnDateRange"
+                            style="@style/DateFilterButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Pilih Tanggal"
+                            app:icon="@drawable/ic_date_range"
+                            app:iconGravity="textStart" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSort"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="8dp"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
+                            android:padding="0dp"
+                            app:cornerRadius="20dp"
+                            app:icon="@drawable/ic_sort_asc"
+                            app:iconGravity="textStart"
+                            app:iconPadding="0dp"
+                            tools:ignore="SpeakableTextPresentCheck" />
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp">
+
+                        <TextView
+                            android:id="@+id/tvTitleWaterLevel"
+                            style="@style/ChartTitle"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"
+                            android:text="Grafik Ketinggian Air"
+                            android:textSize="18sp" />
+
+                        <ImageButton
+                            android:id="@+id/btnResetZoomWaterLevel"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="8dp"
+                            android:layout_toEndOf="@id/tvTitleWaterLevel"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Reset Zoom"
+                            android:src="@drawable/ic_fit_screen"
+                            app:tint="?attr/textColorSecondary" />
+
+                        <LinearLayout
+                            android:id="@+id/layoutHighlightWaterLevel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:gravity="end"
+                            android:orientation="vertical"
+                            android:visibility="invisible"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:id="@+id/tvHighlightValueWaterLevel"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                tools:text="450.7 cm" />
+
+                            <TextView
+                                android:id="@+id/tvHighlightTimestampWaterLevel"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorSecondary"
+                                android:textSize="12sp"
+                                tools:text="14 Agu 2025, 19:57" />
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <com.github.mikephil.charting.charts.LineChart
+                        android:id="@+id/chartWaterLevel"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginBottom="16dp" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp">
+
+                        <TextView
+                            android:id="@+id/tvTitleTemp"
+                            style="@style/ChartTitle"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"
+                            android:text="Grafik Suhu"
+                            android:textSize="18sp" />
+
+                        <ImageButton
+                            android:id="@+id/btnResetZoomTemp"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="8dp"
+                            android:layout_toEndOf="@id/tvTitleTemp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Reset Zoom"
+                            android:src="@drawable/ic_fit_screen"
+                            app:tint="?attr/textColorSecondary" />
+
+                        <LinearLayout
+                            android:id="@+id/layoutHighlightTemp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:gravity="end"
+                            android:orientation="vertical"
+                            android:visibility="invisible"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:id="@+id/tvHighlightValueTemp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                tools:text="27.5 °C" />
+
+                            <TextView
+                                android:id="@+id/tvHighlightTimestampTemp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorSecondary"
+                                android:textSize="12sp"
+                                tools:text="14 Agu 2025, 19:57" />
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <com.github.mikephil.charting.charts.LineChart
+                        android:id="@+id/chartTemp"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginBottom="16dp" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp">
+
+                        <TextView
+                            android:id="@+id/tvTitleRain"
+                            style="@style/ChartTitle"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"
+                            android:text="Grafik Curah Hujan"
+                            android:textSize="18sp" />
+
+                        <ImageButton
+                            android:id="@+id/btnResetZoomRain"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="8dp"
+                            android:layout_toEndOf="@id/tvTitleRain"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Reset Zoom"
+                            android:src="@drawable/ic_fit_screen"
+                            app:tint="?attr/textColorSecondary" />
+
+                        <LinearLayout
+                            android:id="@+id/layoutHighlightRain"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:gravity="end"
+                            android:orientation="vertical"
+                            android:visibility="invisible"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:id="@+id/tvHighlightValueRain"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                tools:text="Tidak Hujan" />
+
+                            <TextView
+                                android:id="@+id/tvHighlightTimestampRain"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorSecondary"
+                                android:textSize="12sp"
+                                tools:text="14 Agu 2025, 19:57" />
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <com.github.mikephil.charting.charts.LineChart
+                        android:id="@+id/chartRain"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginBottom="16dp" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp">
+
+                        <TextView
+                            android:id="@+id/tvTitleTds"
+                            style="@style/ChartTitle"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"
+                            android:text="Grafik TDS"
+                            android:textSize="18sp" />
+
+                        <ImageButton
+                            android:id="@+id/btnResetZoomTds"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="8dp"
+                            android:layout_toEndOf="@id/tvTitleTds"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Reset Zoom"
+                            android:src="@drawable/ic_fit_screen"
+                            app:tint="?attr/textColorSecondary" />
+
+                        <LinearLayout
+                            android:id="@+id/layoutHighlightTds"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:gravity="end"
+                            android:orientation="vertical"
+                            android:visibility="invisible"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:id="@+id/tvHighlightValueTds"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                tools:text="0.4 ppm" />
+
+                            <TextView
+                                android:id="@+id/tvHighlightTimestampTds"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorSecondary"
+                                android:textSize="12sp"
+                                tools:text="14 Agu 2025, 19:57" />
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <com.github.mikephil.charting.charts.LineChart
+                        android:id="@+id/chartTds"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginBottom="16dp" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp">
+
+                        <TextView
+                            android:id="@+id/tvTitleTurbidity"
+                            style="@style/ChartTitle"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"
+                            android:text="Grafik Kekeruhan"
+                            android:textSize="18sp" />
+
+                        <ImageButton
+                            android:id="@+id/btnResetZoomTurbidity"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="8dp"
+                            android:layout_toEndOf="@id/tvTitleTurbidity"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Reset Zoom"
+                            android:src="@drawable/ic_fit_screen"
+                            app:tint="?attr/textColorSecondary" />
+
+                        <LinearLayout
+                            android:id="@+id/layoutHighlightTurbidity"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:gravity="end"
+                            android:orientation="vertical"
+                            android:visibility="invisible"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:id="@+id/tvHighlightValueTurbidity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorPrimary"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                tools:text="2901.2 NTU" />
+
+                            <TextView
+                                android:id="@+id/tvHighlightTimestampTurbidity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/textColorSecondary"
+                                android:textSize="12sp"
+                                tools:text="14 Agu 2025, 19:57" />
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <com.github.mikephil.charting.charts.LineChart
+                        android:id="@+id/chartTurbidity"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginBottom="16dp" />
+
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <ProgressBar
+                android:id="@+id/pbDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvStatusDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textColor="?attr/textColorSecondary"
+                android:textSize="16sp"
+                android:visibility="gone"
+                tools:text="Sedang memuat data..."
+                tools:visibility="visible" />
+
+        </FrameLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

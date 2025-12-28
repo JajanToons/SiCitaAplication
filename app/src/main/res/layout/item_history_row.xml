@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:layout_marginHorizontal="2dp"
+    app:cardBackgroundColor="?attr/cardColor"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="?attr/dividerColor">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="14dp">
+
+        <TextView
+            android:id="@+id/tvTimestamp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2.6"
+            android:textColor="?attr/textColorPrimary"
+            android:textSize="13sp"
+            tools:text="24 Agustus 2025,\n14:27:37" />
+
+        <TextView
+            android:id="@+id/tvWaterLevel"
+            style="@style/TableBodyText"
+            android:layout_weight="1.2"
+            tools:text="451.0" />
+
+        <TextView
+            android:id="@+id/tvTemperature"
+            style="@style/TableBodyText"
+            android:layout_weight="1.2"
+            tools:text="26.31" />
+
+        <TextView
+            android:id="@+id/tvTurbidity"
+            style="@style/TableBodyText"
+            android:layout_weight="1.4"
+            tools:text="2821.1" />
+
+        <TextView
+            android:id="@+id/tvTds"
+            style="@style/TableBodyText"
+            android:layout_weight="1.2"
+            tools:text="79.86" />
+
+        <TextView
+            android:id="@+id/tvRainfall"
+            style="@style/TableBodyText"
+            android:layout_weight="1.4"
+            tools:text="N/A" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

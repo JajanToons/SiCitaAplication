@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:clipToPadding="false">
+
+    <ImageButton
+        android:id="@+id/btn_clear_search"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Hapus Teks"
+        android:src="@drawable/ic_clear"
+        android:visibility="gone"
+        app:tint="?attr/textColorSecondary"
+        tools:visibility="visible" />
+
+    <EditText
+        android:id="@+id/et_search_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/btn_clear_search"
+        android:background="@android:color/transparent"
+        android:hint="Cari..."
+        android:imeOptions="actionSearch"
+        android:inputType="text"
+        android:maxLines="1"
+
+        android:maxLength="30"
+
+        android:textColor="?attr/textColorPrimary"
+        android:textColorHint="?attr/textColorSecondary"
+        android:textSize="16sp" />
+
+</RelativeLayout>

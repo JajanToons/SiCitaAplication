@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/settings_scroll_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".ui.SettingsFragment">
+
+    <LinearLayout
+        android:id="@+id/settings_fragment_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardProfile"
+            style="@style/SettingsCardView">
+            <LinearLayout style="@style/SettingsCardContent">
+                <TextView
+                    style="@style/SettingsCardTitle"
+                    android:text="Profil Pengguna" />
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilUsername"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:hint="Username">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etUsername"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLength="20"
+                        android:maxLines="1"
+                        android:inputType="text" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="Email">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:enabled="false"
+                        android:focusable="false" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/btnSaveUsername"
+                    style="@style/CustomActionButtonCard"
+                    android:layout_marginTop="16dp">
+                    <TextView
+                        style="@style/CustomActionButtonText"
+                        android:text="Simpan Username" />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardPassword"
+            style="@style/SettingsCardView">
+            <LinearLayout style="@style/SettingsCardContent">
+                <TextView
+                    style="@style/SettingsCardTitle"
+                    android:text="Ubah Password" />
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:hint="Password Saat Ini"
+                    app:endIconMode="password_toggle">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etCurrentPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPassword" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="Password Baru"
+                    app:endIconMode="password_toggle">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etNewPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPassword" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="Konfirmasi Password Baru"
+                    app:endIconMode="password_toggle">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etConfirmNewPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPassword" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/btnChangePassword"
+                    style="@style/CustomActionButtonCard"
+                    android:layout_marginTop="16dp">
+                    <TextView
+                        style="@style/CustomActionButtonText"
+                        android:text="Ubah Password" />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardTheme"
+            style="@style/SettingsCardView">
+            <LinearLayout style="@style/SettingsCardContent">
+                <TextView
+                    style="@style/SettingsCardTitle"
+                    android:text="Tema Tampilan" />
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchTheme"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Mode Tema Gelap"
+                    android:textColor="?attr/textColorPrimary" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardNotification"
+            style="@style/SettingsCardView">
+            <LinearLayout style="@style/SettingsCardContent">
+                <TextView
+                    style="@style/SettingsCardTitle"
+                    android:text="Preferensi Notifikasi &amp; Izin" />
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchNotifications"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Terima Notifikasi Peringatan"
+                    android:textColor="?attr/textColorPrimary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="Menerima pemberitahuan untuk peringatan banjir, kenaikan air cepat, kualitas air kritis, dan status perangkat (online/offline)."
+                    android:textColor="?attr/textColorSecondary"
+                    android:textSize="12sp"/>
+
+                <LinearLayout
+                    android:id="@+id/per_device_options_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="16dp"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Notifikasi per Perangkat"
+                        android:textColor="?attr/textColorSecondary"
+                        android:textSize="14sp"/>
+
+                    <TextView
+                        android:id="@+id/tv_offline_warning"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Koneksi internet diperlukan untuk mengubah pengaturan ini."
+                        android:textColor="?attr/textColorSecondary"
+                        android:paddingTop="8dp"
+                        android:visibility="gone"
+                        tools:visibility="visible"/>
+
+                    <LinearLayout
+                        android:id="@+id/device_notification_list_container"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingTop="8dp"/>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="16dp"
+                        android:background="?attr/dividerColor"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/flood_alarm_options_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:text="Volume Suara Peringatan Banjir"
+                        android:textColor="?attr/textColorSecondary"
+                        android:textSize="14sp"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <ImageButton
+                            android:id="@+id/btnMuteToggle"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Bisukan atau aktifkan suara"
+                            android:padding="12dp"
+                            app:srcCompat="@drawable/ic_volume_up"
+                            app:tint="?attr/textColorSecondary" />
+                        <SeekBar
+                            android:id="@+id/seekBarVolume"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:max="100"
+                            tools:progress="80" />
+                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/tvVolumeValue"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_horizontal"
+                        android:textColor="?attr/textColorPrimary"
+                        android:textStyle="bold"
+                        tools:text="80%" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnTestNotification"
+                        style="@style/OutlinedActionButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="Tes Suara Notifikasi Banjir" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:paddingStart="4dp"
+                        android:paddingEnd="4dp"
+                        android:text="Catatan: Suara untuk notifikasi lainnya (kenaikan cepat, kualitas air, status perangkat) akan mengikuti volume notifikasi/media ponsel Anda."
+                        android:textColor="?attr/textColorSecondary"
+                        android:textSize="12sp"
+                        android:lineSpacingExtra="4dp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/advanced_permission_options_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginBottom="8dp"
+                        android:background="?attr/dividerColor"/>
+
+                    <TextView
+                        style="@style/SettingsCardTitle"
+                        android:textSize="16sp"
+                        android:text="Pengaturan Baterai (Penting)" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:lineSpacingExtra="4dp"
+                        android:text="Agar notifikasi selalu diterima tepat waktu, izinkan aplikasi untuk berjalan tanpa batasan di latar belakang."
+                        android:textColor="?attr/textColorSecondary" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Status Saat Ini:"
+                            android:textColor="?attr/textColorSecondary" />
+                        <TextView
+                            android:id="@+id/tvBatteryStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"
+                            android:textColor="?attr/textColorPrimary"
+                            tools:text="Dioptimalkan" />
+                    </LinearLayout>
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/btnOpenBatterySettings"
+                        style="@style/CustomActionButtonCard"
+                        android:layout_marginTop="16dp">
+                        <TextView
+                            style="@style/CustomActionButtonText"
+                            android:text="Buka Pengaturan" />
+                    </androidx.cardview.widget.CardView>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginBottom="8dp"
+                        android:background="?attr/dividerColor"/>
+
+                    <TextView
+                        style="@style/SettingsCardTitle"
+                        android:textSize="16sp"
+                        android:text="Izin Autostart (Penting)" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:lineSpacingExtra="4dp"
+                        android:text="Di beberapa merk ponsel (Xiaomi, Oppo, Vivo, dll.), izin ini wajib agar aplikasi bisa menerima notifikasi saat tidak dibuka."
+                        android:textColor="?attr/textColorSecondary" />
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/btnOpenAutostartSettings"
+                        style="@style/CustomActionButtonCard"
+                        android:layout_marginTop="16dp">
+                        <TextView
+                            style="@style/CustomActionButtonText"
+                            android:text="Buka Pengaturan Autostart" />
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            style="@style/OutlinedActionButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Logout" />
+
+    </LinearLayout>
+</ScrollView>

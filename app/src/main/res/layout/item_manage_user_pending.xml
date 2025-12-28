@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/tvUserId"
+        style="@style/TableBodyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:gravity="center"
+        tools:text="8" />
+
+    <TextView
+        android:id="@+id/tvUsername"
+        style="@style/TableBodyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.5"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:maxLines="2"
+        tools:text="faru" />
+
+    <TextView
+        android:id="@+id/tvUserEmail"
+        style="@style/TableBodyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3.5"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:maxLines="2"
+        tools:text="bro@mail.com" />
+
+    <TextView
+        android:id="@+id/tvUserRole"
+        style="@style/TableBodyText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:gravity="center"
+        tools:text="Admin" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.5"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnApprove"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Setujui Pengguna"
+            app:icon="@drawable/ic_check"
+            app:iconTint="@color/status_online" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDelete"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Hapus Pengguna"
+            app:icon="@drawable/ic_delete"
+            app:iconTint="@color/status_offline" />
+    </LinearLayout>
+
+</LinearLayout>

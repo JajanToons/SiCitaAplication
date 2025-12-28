@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "75524245459",
+    "project_id": "sicitalog",
+    "storage_bucket": "sicitalog.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75524245459:android:dc19ba8bf69ff8dba85126",
+        "android_client_info": {
+          "package_name": "com.example.sicita"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "75524245459-beikc39ubl90msd7e7bv82noemsn1q2a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sicita",
+            "certificate_hash": "6faaffbcb3590186f5e6adef00ef4c71528eb55d"
+          }
+        },
+        {
+          "client_id": "75524245459-rkv15ckjmfciu90sbvpifkc4tb4l0crb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBz1Kdu0fEC7HRIlMzj2be8aK8PSRIIRrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "75524245459-rkv15ckjmfciu90sbvpifkc4tb4l0crb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

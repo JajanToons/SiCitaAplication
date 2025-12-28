@@ -1,0 +1,47 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.SiCita" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="backgroundColor">@color/dark_background</item>
+        <item name="cardColor">@color/dark_card</item>
+        <item name="textColorPrimary">@color/dark_text_primary</item>
+        <item name="textColorSecondary">@color/text_secondary_dark</item>
+        <item name="inputBackgroundColor">@color/dark_background</item>
+        <item name="dividerColor">@color/dark_divider</item>
+        <item name="buttonPrimaryColor">@color/dark_button_primary</item>
+        <item name="buttonTextColor">@color/dark_text_primary</item>
+        <item name="buttonBorderColor">@color/dark_button_border</item>
+        <item name="linkColor">@color/dark_link</item>
+        <item name="buttonBackground">@drawable/bg_button_dark</item>
+
+        <item name="filterButtonBackgroundColorUnchecked">@color/dark_card</item>
+        <item name="filterButtonTextColorUnchecked">?attr/textColorSecondary</item>
+        <item name="filterButtonTextColorChecked">@color/dark_text_primary</item>
+        <item name="tonalButtonBackgroundColor">@color/dark_tonal_button_bg</item>
+
+        <item name="colorPrimary">?attr/linkColor</item>
+
+        <item name="android:statusBarColor">?attr/backgroundColor</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="FilterChipButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">#B388FF</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">72dp</item>
+        <item name="elevation">2dp</item>
+    </style>
+
+    <style name="TableHeaderText">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">end</item> <item name="android:textColor">?attr/textColorSecondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

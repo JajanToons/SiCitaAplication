@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SiCita</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">75524245459-s9rmsj8oto5fuc68p9hq0gt620l1i6ej.apps.googleusercontent.com</string>
+    <string name="test_notification">Test Notifikasi</string>
+    <string name="stop_test">Hentikan Tes</string>
+</resources>
